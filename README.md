@@ -14,14 +14,14 @@ custom logic, just OpenCode's own navigation.
 
 ## Demo
 
-![better-subagents in the OpenCode TUI](demo.gif)
+![better-subagents in the OpenCode TUI](demo-v2.gif)
 
 Three real code-review missions are launched from one message. The sidebar lists
 them with a live braille spinner; the subagent picker is opened with the arrow
 keys and shows their Running state; pressing Enter lands in a child, where the
 list stays visible in the right-hand bar.
 
-Full-quality MP4: [`demo.mp4`](demo.mp4)
+Full-quality MP4: [`demo-v2.mp4`](demo-v2.mp4)
 
 ## What it does
 
