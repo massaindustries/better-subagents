@@ -12,6 +12,16 @@ custom logic, just OpenCode's own navigation.
  ○ Summarize OpenTUI layout docs
 ```
 
+## Demo
+
+![better-subagents in the OpenCode TUI](demo.gif)
+
+Four subagents are launched from one message. The sidebar lists them with a live
+braille spinner; the subagent picker is opened with the arrow keys; pressing Enter
+lands in a child, where the list stays visible in the right-hand bar.
+
+Full-quality MP4: [`demo.mp4`](demo.mp4)
+
 ## What it does
 
 - Lists the live subagents of the current session in the sidebar, one row each.
